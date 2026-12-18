@@ -3,10 +3,10 @@ export const APP_IDENTITY = {
   displayName: 'is2ppt',
   frontendPackageName: 'is2ppt-frontend',
   storagePrefix: 'is2ppt',
-  repository: 'PuPuSama/IS2PPT-DEMO',
-  repositoryUrl: 'https://github.com/PuPuSama/IS2PPT-DEMO',
-  repositoryIssuesUrl: 'https://github.com/PuPuSama/IS2PPT-DEMO/issues',
-  repositoryShowcasesUrl: 'https://github.com/PuPuSama/IS2PPT-DEMO/issues',
+  repository: 'PuPuSama/IS2PPT',
+  repositoryUrl: 'https://github.com/PuPuSama/IS2PPT',
+  repositoryIssuesUrl: 'https://github.com/PuPuSama/IS2PPT/issues',
+  repositoryShowcasesUrl: 'https://github.com/PuPuSama/IS2PPT/issues',
 } as const;
 
 export const getRepositoryApiUrl = () =>

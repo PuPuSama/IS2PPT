@@ -502,7 +502,7 @@ const { app } = require('electron');
 const log = require('electron-log');
 
 const REPO_OWNER = 'PuPuSama';
-const REPO_NAME = 'IS2PPT-DEMO';
+const REPO_NAME = 'IS2PPT';
 
 function checkForUpdates() {
   return new Promise((resolve, reject) => {
